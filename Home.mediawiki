@@ -1,0 +1,79 @@
+Welcome to the INTRODUCTION-TO-SQL wiki!
+
+**Introduction to SQL**
+
+What is SQL ?
+
+SQL basically stands for Structured Query Language.
+It includes database creation, database deletion, fetching rows form it, modifying rows of database, etc.
+It helps in manipulating and retrieving data that is stored in relational Databases like MYSQL, MS Access, Oracle, Postgres and SQL Server as these all servers uses SQL as their standard database language.
+
+What is Relational Database ?
+
+The Relational Database is the type of database that stores and provides access to the data-points that are related to each other.
+Relational Databases are based on the relational model, an intuitive, straightforward way of representing data into tables.
+In Relational Databases each row in a table is a record which is associated with Unique ID called Key.
+The column of the table holds attribute of the data, and each record usually has the value for each attribute, making it easy to establish relationship among the data points.
+Fig : Relational Database Design (source : researchgate.net)
+Fig : Relational Database Design (source: [researchgate.net](https://www.researchgate.net/figure/Relational-Database-Design_fig3_260590111))
+
+Difference Between MYSQL, Postgre SQL and SQL Server
+
+PostgreSQL:
+Postgre is the Object Relational Database Management System (ORDMS) with an emphasis on extensibility and standard compliance.
+Postgre is transactional, has updatable and materialized views, triggers and foreign keys.
+It also supports functions and stores procedures.
+It is worth mentioning that Postgre also supports many NOSQL Functions as well.
+
+MYSQL :
+
+MYSQL is the open sourced Database Management System.
+The most common use for MYSQL however, is for the purpose of a web database.
+MSQL is not Extensible.
+Just like postgre and all other relational databases for that matter, MYSQL uses table as the main component and has more or less same features as that of Postgre SQL.
+
+SQL SERVER :
+
+SQL SERVER is owned and developed by Microsoft Corporation.
+The primary function of SQL SERVER is to store and access data as it is required by other applications, whether they are running on other computers that are connected to a network or the computer on which the server is stored.
+SQL Server Supports languages such as C++,Java, Ruby, Visual Basics, Delphi, R.
+SQL SERVER needs large amount of operational storage space
+SQL Server is Expensive.
+BASIC UNDERSTANDING OF KEYS IN SQL
+Primary Keys :
+Primary key is the single column in database which contains unique values in each row to represent each record respectively.
+
+Composite Keys :
+Composite key is a primary key where multiple column may be used to identify the record uniquely.
+
+Every Composite key is Primary key but every primary key may or may not be composite key.
+
+Foreign Keys :
+Foreign key is the column in database which references the primary key of other table. Using this we can connect our tables to create relationships between them.
+
+SQL CLASSIFICATION
+
+
+DDL : DATA DEFINITION LANGUAGE
+Data Definition language actually consists of the command that are basically used to define the database schema.
+DDL allows us to ADD/MODIFY/DELETE the existing structure which contains the data or which allows us to access / Maintain the data.
+Create : this is used to create the database and it’s objects.
+Alter : to modify the structure of existing database
+Drop : deletes objects from the database
+Truncate : removes all records from the table, including the memory allocated to the table.
+DML : DATA MANIPULATION LANGUAGE
+DML Command unable us to work with the data that goes into database.
+Select : used to retrieve data from the table
+Insert : Inserts data into table/database
+Update : Update existing data of table/database
+Delete : Deletes all records from the database
+DCL : DATA CONTROL LANGUAGE
+DCL commands allows us to give of withdraw the permissions to particular table or database.
+Grant : used to access privilege to database/table
+Revoke : Withdraw user access privileges from database/tables which were given using grant command
+TCL : TRANSACTIONAL CONTROL LANGUAGE
+TCL command lets to commit and revoke changes in the server. Also it allows us to save points where it is appropriate.
+Commit : saves all the changes done in last transaction permanently
+Rollback : Cancels all the modifications done in last transaction
+                                      
+                                         Thank you for reading this article !!
